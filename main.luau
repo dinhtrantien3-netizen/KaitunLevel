@@ -4,4 +4,4 @@ local Replicated = game:GetService("ReplicatedStorage")
 
 local Commf = Replicated:WaitForChild("Remotes"):WaitForChild("CommF_")
 
-Commf:InvokeServer("SetTeam", "Pirates")
+Commf:InvokeServer("SetTeam", "Marines")
